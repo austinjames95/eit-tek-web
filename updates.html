@@ -68,11 +68,42 @@
     <div class="log" id="log">
       <article class="entry featured" data-cat="hardware" data-phase="S1">
         <div class="entry-meta">
-          <span class="phase-tag">11/12/26</span>
+          <span class="phase-tag">12/08/26</span>
           <span class="cat-tag" data-cat="hardware">Research</span>
         </div>
         <div class="entry-body" style='justify-content: center;'>
           <span class="now-pill">Latest update</span>
+          <h3>3D Analysis of Conductivity Maps + Continuing Hardware Dev</h3>
+          <p>          
+            Hi all, I have made good headway on analyzing both 2D and 3D conductivity maps using Sim4Life. I also wanted to clarify my usage purposes specifically of Sim4Life, as I will soon be under contract
+            and want to avoid any legal issues related to non-university usage. Over the past 3 months I have been working with Rensselaer Polytechnic Institute's biomedical engineering department to pursue 
+            research regarding the quality gains of anatomically registered electrodes specifically for analyzing the ankle / ankle joint. Though this research is related to the design goals of EIT-tek. The 
+            software is in no way being used for financial gains. 
+            
+            Over the past few weeks I have been able to focus more on research and made notable progress in analyzing impedance and conductivity maps in Sim4Life. Below are some of the images generated along with
+            a heatmap of sigma (S/m) values. The 3D image was created using 2 rings of 16 electrodes operating at 50kHz using a square pattern. The next steps of the project is understanding where electrodes produce
+            the greatest improvement in image quality and accuracy. 
+
+            I have also made some progress on an updated 1:32 MUX board for physical testing of this simulation, I have mostly scrapped the earlier version of the PCB due to the poor image quality and lack of data 
+            associated with 2D images. I will update sooner than last time.
+          </p>
+
+          <div class="entry-images">
+            <img src="./images/recon3d_3d.png" width="300px">
+            <img src="./images/recon3d_slices.png" width="500px">
+          </div>
+
+          <div class="artifact">
+            <span>#dev-log</span><span>#research</span>
+          </div>
+        </div>
+      </article>
+      <article class="entry" data-cat="hardware" data-phase="S1">
+        <div class="entry-meta">
+          <span class="phase-tag">11/12/26</span>
+          <span class="cat-tag" data-cat="hardware">Research</span>
+        </div>
+        <div class="entry-body" style='justify-content: center;'>
           <h3>Simulations and Electrode Geometry</h3>
           <p>          
             Hi all, its been a minute since I posted some progress of the project. Over the past month I have been trying to get the desktop version of Sim4Life so I could run simulations on my own hardware 
@@ -110,9 +141,10 @@
             most. The more I looked into and researched the topic, the more I realized that I could not "wing" my project as I once thought I could. These discoveries have led me to begin academic research relating 
             to finding the optimal electrode geometry for analyzing deep edema in the ankle joint. Over the past month I have been contacting university professors and researchers to try and gather interest in my 
             project, through their guidance I have decided to split this research into 3 sections: simulation and anatomical registering, hardware design, and human testing. I am unsure on how long this research will 
-            take, but I believe it is vital for my understanding of the science and methods of this field. Recently, I have obtained access to sim4life.science and their world class anatomical models for testing. 
-            The photo attached is from their online software, I plan to write a python program that can alter the electrode geometry, then run a simulation to gather data, then compare those results to other electrode 
-            geometries. The roadblock I am have run into is figuring out where I should place the artificial volume in the anatomical model. I will keep updating as more advancements are made in this project. 
+            take, but I believe it is vital for my understanding of the science and methods of this field. Recently, I have obtained access to sim4life.science and their world class anatomical models for testing 
+            (purely for academic research purposes). The photo attached is from their online software, I plan to write a python program that can alter the electrode geometry, then run a simulation to gather data, 
+            then compare those results to other electrode geometries. The roadblock I am have run into is figuring out where I should place the artificial volume in the anatomical model. I will keep updating as more 
+            advancements are made in this project. 
 
           </p>
           <div class="entry-images">
