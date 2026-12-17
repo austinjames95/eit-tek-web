@@ -31,7 +31,7 @@
 
 .hero-title {
   margin: 48px 0 24px;
-  font-size: clamp(64px, 11.5vw, 180px);
+  font-size: clamp(48px, 9.2vw, 136px);
 }
 .hero-title .red { color: var(--red); }
 .hero-title .underline {
@@ -524,7 +524,7 @@
 }
 /* ===== 3-up stats (Market) — a class instead of an inline style so it can go responsive ===== */
 .stats.stats-3 { grid-template-columns: repeat(3, 1fr); }
-@media (max-width: 700px) {
+@media (max-width: 900px) {
   .stats.stats-3 { grid-template-columns: 1fr; }
 }
 
